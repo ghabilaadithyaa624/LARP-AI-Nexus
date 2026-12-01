@@ -2,7 +2,7 @@
 
 **Assessment Date:** `2026-12-01`  
 **Release Tag Target:** `v1.0.0`  
-**Verdict:** **READY FOR PRODUCTION COMPANION USE (GO)** — subject to documented hardware bounds in [KNOWN_LIMITATIONS.md](KNOWN_LIMITATIONS.md).
+**Historical v1.0.0 verdict:** **READY FOR PRODUCTION COMPANION USE (GO)** — subject to documented hardware bounds in [KNOWN_LIMITATIONS.md](KNOWN_LIMITATIONS.md). This historical assessment does **not** establish readiness for the requested Corporation v1.5.0 integration cycle. Current-cycle verdict: **BLOCKED / READINESS NOT CALCULATED**; see the addendum below.
 
 ---
 
@@ -45,3 +45,32 @@
 ## 3. Release Gate Recommendation
 
 All core architectural, security, isolation, governance, live inference, and Windows NSIS packaging acceptance gates are **GREEN**. Approved for immediate `v1.0.0` release tagging and side-by-side Founder operation alongside `LARP AI Corporation`.
+
+---
+
+## 4. Integration Cycle Addendum — 2026-12-01 (Current Session)
+
+**Scope:** The requested Corporation v1.5.0 integration of Proposals 1–3, not the historical Nexus v1.0.0 release.
+
+**Current verdict:** **NO-GO / BLOCKED**. **Readiness percentage: NOT CALCULATED.** The contractual denominator and required live evidence are unavailable; no numerical score is justified.
+
+| Gate | Current status | Evidence boundary |
+|---|---|---|
+| Founder authorization and three payload hashes | **BLOCKED** | No live Nexus approval/proposal database or nonce available |
+| Corporation baseline and preservation | **NOT VERIFIABLE** | Corporation checkout at commit `63b3c4b` and audit reports are not mounted; this session made no Corporation writes |
+| Ordered proposal integration and regressions | **NOT RUN** | No verified packages, Corporation source, or target tests |
+| Frozen acceptance and contract-anchored QA | **NOT VERIFIABLE** | No live contract. The test fixture's 12-requirement row is synthetic and was not used as a denominator |
+| JSON Validator recovery and independent QA | **NOT RUN** | No live workspace or bounded Corporation runtime |
+| Matched project evaluations | **NOT RUN** | No live projects, frozen requirement set, or Ollama runtime |
+| Nexus ARGUS release audit | **NOT RUN** | No integrated release or ARGUS runtime evidence |
+| Model routing / RAM protection | **PARTIAL: MECHANISM ONLY** | Existing mock-based Nexus tests pass, but no live target-host VRAM or model evaluation was available |
+| Read-only bridge compatibility | **PARTIAL** | Read-only implementation and synthetic bridge regression exist; updated Corporation compatibility is unverified |
+| Windows v1.5.0 executable/installer | **NOT BUILT** | Release gates did not pass; Corporation source/build environment is absent |
+
+### Resource and execution boundary
+
+The current Linux sandbox reported 3.8 GiB total RAM, 3.4 GiB free / 3.6 GiB available, and 20 GiB disk available at the post-test check. No NVIDIA/ROCm telemetry utility or Ollama executable was present, so target-host VRAM and local model state could not be inspected. These readings do not validate the user-provided Windows-host figure of 92.8% RAM usage / 1,158 MiB available. No model inference, training, or heavyweight build was run.
+
+The offline Nexus suite returned **16 passed, 1 failed, 1 skipped**; the failure is a Windows-specific sandbox-isolation assertion run under Linux, and the live Ollama/Corporation test was skipped. See [COMBINED_REGRESSION_REPORT.md](COMBINED_REGRESSION_REPORT.md).
+
+This addendum supersedes the historical v1.0.0 GO verdict for decisions about this requested integration cycle. The prior v1.0.0 scorecard remains historical evidence only; it is not a v1.5.0 readiness calculation.
