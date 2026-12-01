@@ -60,3 +60,11 @@
 - **Fresh Install:** Run `release/LARP AI Nexus Setup.exe`. Installs per-user under `%LOCALAPPDATA%\LARP AI Nexus\` with zero modifications to `LARP AI Corporation`.
 - **Single-Instance Safety:** Launching a second desktop instance returns exit code `101` cleanly without spawning orphan sidecar processes.
 - **Data Persistence:** Runtime database, Vault notes, datasets, and isolated proposals live under `%LOCALAPPDATA%\LARP\LARP AI Nexus\`. Uninstalling the Nexus binary package preserves user research data unless removed manually.
+
+---
+
+## Integration Cycle Addendum — 2026-12-01 (Not a Product Release)
+
+This checkpoint did **not** produce a LARP AI Corporation v1.5.0 release. The three proposal payloads and Founder authorization records were not available for verification, the Corporation checkout/runtime was absent, and the release gates did not pass. No Corporation executable or installer was built; no live JSON Validator repair, matched evaluation, or ARGUS release audit was performed.
+
+Only integration-status documentation was added to this Nexus checkout. No application source, model weights, training artifacts, or Corporation files were changed. `SHA256SUMS.txt` at the repository root records checksums for this checkpoint's documentation reports only. The historical `release/SHA256SUMS.txt` for Nexus v1.0.0 was left unchanged; its referenced binaries are not present in this checkout and it is not evidence of a Corporation v1.5.0 build.

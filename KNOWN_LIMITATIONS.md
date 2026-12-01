@@ -64,4 +64,28 @@ This disclosure documents verified engineering constraints, deferred executions,
     - Proposals (such as `prop_90d95681298f`) are generated and verified strictly in isolated sandbox worktrees/directories (`2 passed in 0.16s`) and packaged for Founder review (`PENDING_APPROVAL` / `apr_362fb4fbc739`). Automatic binary or repository writes to `LARP-AI-OS` or `%LOCALAPPDATA%\Programs\LARP AI Corporation` are structurally prohibited.
 
 11. **Single-User Local Workstation Threat Model**
-    - Control-plane HTTP/SSE binds strictly to loopback (`127.0.0.1`) with per-session bearer tokens and SHA-256 hashed single-use Founder approval nonces minted at approval time. Nexus v1.0.0 is designed as a single-Founder local desktop application rather than a multi-tenant network service.
+   - Control-plane HTTP/SSE binds strictly to loopback (`127.0.0.1`) with per-session bearer tokens and SHA-256 hashed single-use Founder approval nonces minted at approval time. Nexus v1.0.0 is designed as a single-Founder local desktop application rather than a multi-tenant network service.
+
+---
+
+## 5. Current Nexus-to-Corporation Integration Cycle — 2026-12-01
+
+The following are current-session limitations for the requested Corporation v1.5.0 integration; they do not overwrite the historical v1.0.0 results above:
+
+12. **Founder Approval Store and Payloads Not Mounted**
+   - The current environment has no Nexus runtime database, proposal rows, approval rows, or single-use nonce for the three supplied IDs. The IDs alone cannot prove approval or authorize staging. Payload hashes and the `proposal_stage` action binding were therefore not validated, and no approval was created, decided, consumed, or bypassed.
+
+13. **Corporation Source, Runtime, and Reports Not Mounted**
+   - There is no live Corporation checkout at the configured/default path, Corporation SQLite database, Windows `LOCALAPPDATA`, frozen acceptance contract, or bounded engineering runtime in this workspace. Corporation commit `63b3c4b` and Corporation-side untracked audit reports could not be inspected. No Corporation files were changed.
+
+14. **Synthetic Fixtures Are Not Live Contracts or Repairs**
+   - `tests/conftest.py` contains a synthetic LARP JSON Validator fixture and a synthetic quality report with 12 requirements. These fixtures test Nexus behavior only; they are not the live Corporation contract or a valid readiness denominator. The fixture was not used to claim project recovery or requirement completion.
+
+15. **Linux Sandbox Is Not the Target Windows Host**
+   - The current container reported approximately 3.8 GiB total RAM and 3.6 GiB available, but no NVIDIA/ROCm telemetry tool or Ollama runtime. This does not verify the target's stated 92.8% RAM use / 1,158 MiB available, any VRAM state, or admission for Qwen3.5 4B / Granite 3.3 2B. No inference or heavyweight build was started.
+
+16. **Current Offline Regression Is Not Fully Green**
+   - The available Nexus suite returned 16 passed, 1 failed, and 1 skipped. The failed test expects a Windows restricted-token/job-object sandbox label but ran on Linux and received `subprocess_group_scrubbed_env`; the live Ollama/Corporation test was skipped. No assertions were relaxed. See `COMBINED_REGRESSION_REPORT.md`.
+
+17. **No Fresh Project Comparison or ARGUS Release Audit**
+   - Without the live Corporation application, contractual requirements, evaluation runtime, and ARGUS state, no fresh matched evaluation, independent release audit, or readiness percentage can be reported. Historical Arena results are not substitutes for the requested current-cycle evidence.
